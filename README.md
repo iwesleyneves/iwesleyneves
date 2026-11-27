@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://iwesleyneves.github.io/portfolio/" target="_blank">
+  <a href="https:wesleyneves.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Acesse_Meu_Portfólio-121212?style=for-the-badge&logoColor=50fa7b&labelColor=1a1a1a&color=50fa7b" alt="Portfolio" />
   </a>
 </div>
@@ -57,10 +57,10 @@ Desenvolvedor em fase de conclusão de Análise e Desenvolvimento de Sistemas. F
   <br>
 
   <div align="center">
-    <a href="https://iwesleyneves.github.io/portfolio/" target="_blank">
+    <a href="https://wesleyneves.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portfólio" />
     </a>
-    <a href="https://www.linkedin.com/in/wesley-neves-87532b200/" target="_blank">
+    <a href="https://www.linkedin.com/in/iwesleyneves/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:wesleyneves675@gmail.com">
